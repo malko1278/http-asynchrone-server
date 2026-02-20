@@ -1,4 +1,3 @@
-# http-asynchrone-server
 # Сервер прогноза погоды
 
 Реализация HTTP-сервера на Python для предоставления метеоданных с использованием API [Open-Meteo](https://open-meteo.com/).
